@@ -3,7 +3,7 @@
  "package": "gstools",
  "version": "1.0.0",
  "title": "مكتبة gstools للغة APL",
- "description": "مكتبة gstools للغة APL. كلمات عربية للغة APL تلف حزمة gstools.",
+ "description": "أدوات إحصاء جغرافي بأسماء عربية: تحويلات البيانات اللوغاريتمية والقوسية.",
  "entry": "gstools_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
